@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Untuk Kamu</title>
+
+<style>
+  body {
+    background: #0b0b0b;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 60px;
+  }
+
+  button {
+    padding: 12px 30px;
+    margin: 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .yes {
+    background: #ffffff;
+    color: black;
+  }
+
+  .no {
+    background: #444;
+    color: white;
+  }
+
+  .box {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+    font-size: 18px;
+  }
+</style>
+</head>
+
+<body>
+
+<div id="page1" class="box">
+  <h1>Apakah kamu Nengshi?</h1>
+  <button class="yes" onclick="yesClick()">Ya</button>
+  <button class="no" onclick="noClick()">Tidak</button>
+</div>
+
+<div id="pageYes" class="box" style="display:none;">
+  <h1>🎂 Selamat Ulang Tahun, Nengshi</h1>
+  <p>
+    Semoga hari ini terasa tenang dan hangat.<br><br>
+    Kamu tidak harus sempurna.<br>
+    Kamu tidak harus selalu kuat.<br><br>
+    Cukup jadi dirimu sendiri — itu sudah lebih dari cukup.
+  </p>
+</div>
+
+<div id="pageNo" class="box" style="display:none;">
+  <h1>😌 Hmm...</h1>
+  <p>
+    Kalau bukan Nengshi,<br>
+    ngapain kamu klik link ini?<br><br>
+    Ini bukan untukmu 😛
+  </p>
+</div>
+
+<script>
+  function yesClick() {
+    document.getElementById("page1").style.display = "none";
+    document.getElementById("pageYes").style.display = "block";
+  }
+
+  function noClick() {
+    document.getElementById("page1").style.display = "none";
+    document.getElementById("pageNo").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
